@@ -1,0 +1,58 @@
+[
+  {
+    "abbrev": "gn",
+    "name": "Gênesis",
+    "chapters": [
+      [
+        "No princípio criou Deus os céus e a terra.",
+        "E a terra era sem forma e vazia; e havia trevas sobre a face do abismo; e o Espírito de Deus se movia sobre a face das águas.",
+        "E disse Deus: Haja luz; e houve luz."
+      ]
+    ]
+  },
+  {
+    "abbrev": "sl",
+    "name": "Salmos",
+    "chapters": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "O Senhor é o meu pastor; nada me faltará.",
+        "Deitar-me faz em verdes pastos, guia-me mansamente a águas tranquilas."
+      ]
+    ]
+  },
+  {
+    "abbrev": "jo",
+    "name": "João",
+    "chapters": [
+      [
+        "No princípio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus.",
+        "Ele estava no princípio com Deus.",
+        "Todas as coisas foram feitas por ele, e sem ele nada do que foi feito se fez.",
+        "Nele estava a vida, e a vida era a luz dos homens.",
+        "E a luz resplandece nas trevas, e as trevas não a compreenderam."
+      ]
+    ]
+  }
+]
